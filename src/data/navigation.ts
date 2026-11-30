@@ -187,7 +187,7 @@ export const megaMenus: MegaMenu[] = [
         links: [
           { label: "Integrations Overview", href: "/integrations", description: "How Zoiko Sports approaches imports, connections and data permissions." },
           { label: "Data Imports", href: "/integrations/data-imports", badge: "GATED", description: "Supported file/import patterns once validated." },
-          { label: "APIs & Webhooks", href: "/integrations/apis-webhooks", badge: "GATED", description: "Developer-facing connectivity once public interfaces are supported." },
+          { label: "APIs & Webhooks", href: "/integrations/api-and-webhooks", badge: "GATED", description: "Developer-facing connectivity once public interfaces are supported." },
         ],
       },
       {
@@ -201,8 +201,8 @@ export const megaMenus: MegaMenu[] = [
       {
         heading: "Developers",
         links: [
-          { label: "Developer Documentation", href: "/developers", badge: "FUTURE", description: "Technical documentation for released interfaces." },
-          { label: "API Status", href: "/developers/status", badge: "FUTURE", description: "Availability/status for public interfaces." },
+          { label: "Developer Documentation", href: "/integrations/developer-documentation", badge: "FUTURE", description: "Technical documentation for released interfaces." },
+          { label: "API Status", href: "/integrations/api-status", badge: "FUTURE", description: "Availability/status for public interfaces." },
           { label: "Request an Integration", href: "/integrations/request", description: "Route to scoped inquiry; no implied connector promise." },
         ],
       },
@@ -278,7 +278,7 @@ export const megaMenus: MegaMenu[] = [
         heading: "Get Help",
         links: [
           { label: "Help Center", href: "/support", badge: "GATED", description: "Public/self-service support once content exists." },
-          { label: "Developer Docs", href: "/developers", badge: "FUTURE", description: "Released interface documentation." },
+          { label: "Developer Docs", href: "/integrations/developer-documentation", badge: "FUTURE", description: "Released interface documentation." },
           { label: "Contact Support", href: "/support/contact", badge: "GATED", description: "For authenticated/contracted users when support process is live." },
         ],
       },
@@ -378,8 +378,8 @@ export const footerColumns: NavColumn[] = [
     links: [
       { label: "Integrations Overview", href: "/integrations" },
       { label: "Data Imports", href: "/integrations/data-imports" },
-      { label: "APIs & Webhooks", href: "/integrations/apis-webhooks" },
-      { label: "Developer Documentation", href: "/developers", badge: "GATED" },
+      { label: "APIs & Webhooks", href: "/integrations/api-and-webhooks" },
+      { label: "Developer Documentation", href: "/integrations/developer-documentation", badge: "GATED" },
       { label: "Request an Integration", href: "/integrations/request" },
     ],
   },
