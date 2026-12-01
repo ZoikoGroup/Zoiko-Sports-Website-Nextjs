@@ -33,6 +33,8 @@ export const builtPaths = new Set(["/about", "/integrations", "/integrations/dat
   "/solutions/event-readiness",
   "/solutions/post-event-review",
   "/solutions/update-acknowledgments",
+  "/trust",
+  "/trust/security",
   "/who-we-serve",
   "/who-we-serve/clubs-teams",
   "/who-we-serve/contractors-partners",
