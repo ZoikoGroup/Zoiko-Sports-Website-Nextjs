@@ -14,11 +14,13 @@ const routes = [
     title: "Reliability",
     text: "Supported architecture and operating commitments, reviewed separately from this page.",
     status: "RESERVED",
+    href: "/trust/reliability",
   },
   {
     title: "System Status",
     text: "Live operational status, linked here only once independently monitored and accurate.",
     status: "RESERVED",
+    href: "/status",
   },
   {
     title: "Security",
