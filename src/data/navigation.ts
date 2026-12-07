@@ -261,8 +261,8 @@ export const megaMenus: MegaMenu[] = [
         heading: "Learn",
         links: [
           { label: "Resource Center", href: "/resources", description: "Curated entry point for all public guidance." },
-          { label: "Product Guides", href: "/resources/guides", badge: "GATED", description: "Explain workflows and product usage at the appropriate release stage." },
-          { label: "Insights & Research", href: "/resources/insights", description: "Operational analysis and original research." },
+          { label: "Product Guides", href: "/resources/product-guides", badge: "GATED", description: "Explain workflows and product usage at the appropriate release stage." },
+          { label: "Insights & Research", href: "/resources/insights-research", description: "Operational analysis and original research." },
           { label: "Events & Webinars", href: "/resources/events", badge: "GATED", description: "Only when an active program exists." },
         ],
       },
@@ -397,8 +397,8 @@ export const footerColumns: NavColumn[] = [
     heading: "Resources",
     links: [
       { label: "Resource Center", href: "/resources" },
-      { label: "Guides", href: "/resources/guides" },
-      { label: "Insights", href: "/resources/insights" },
+      { label: "Guides", href: "/resources/product-guides" },
+      { label: "Insights", href: "/resources/insights-research" },
       { label: "Customer Stories", href: "/resources/customer-stories" },
       { label: "FAQs", href: "/resources/faqs" },
     ],
