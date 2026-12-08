@@ -263,7 +263,7 @@ export const megaMenus: MegaMenu[] = [
           { label: "Resource Center", href: "/resources", description: "Curated entry point for all public guidance." },
           { label: "Product Guides", href: "/resources/product-guides", badge: "GATED", description: "Explain workflows and product usage at the appropriate release stage." },
           { label: "Insights & Research", href: "/resources/insights-research", description: "Operational analysis and original research." },
-          { label: "Events & Webinars", href: "/resources/events", badge: "GATED", description: "Only when an active program exists." },
+          { label: "Events & Webinars", href: "/resources/events-webinars", badge: "GATED", description: "Only when an active program exists." },
         ],
       },
       {
