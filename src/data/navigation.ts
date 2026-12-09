@@ -279,7 +279,7 @@ export const megaMenus: MegaMenu[] = [
         links: [
           { label: "Help Center", href: "/support", badge: "GATED", description: "Public/self-service support once content exists." },
           { label: "Developer Docs", href: "/integrations/developer-documentation", badge: "FUTURE", description: "Released interface documentation." },
-          { label: "Contact Support", href: "/support/contact", badge: "GATED", description: "For authenticated/contracted users when support process is live." },
+          { label: "Contact Support", href: "/resources/contact-support", badge: "GATED", description: "For authenticated/contracted users when support process is live." },
         ],
       },
     ],
@@ -417,7 +417,7 @@ export const footerColumns: NavColumn[] = [
     heading: "Support",
     links: [
       { label: "Help Center", href: "/support", badge: "GATED" },
-      { label: "Contact Support", href: "/support/contact", badge: "GATED" },
+      { label: "Contact Support", href: "/resources/contact-support", badge: "GATED" },
       { label: "System Status", href: "/status", badge: "GATED" },
       { label: "Service Updates", href: "/support/service-updates", badge: "GATED" },
     ],
