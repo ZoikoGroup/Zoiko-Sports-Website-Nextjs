@@ -298,8 +298,8 @@ export const megaMenus: MegaMenu[] = [
       {
         heading: "Company",
         links: [
-          { label: "Company Overview", href: "/about", description: "What Zoiko Sports is, who operates it, and how it fits within Zoiko." },
-          { label: "Leadership & Governance", href: "/company/leadership", badge: "GATED", description: "Relevant leadership and governance information once approved." },
+          { label: "Company Overview", href: "/company", description: "What Zoiko Sports is, who operates it, and how it fits within Zoiko." },
+          { label: "Leadership & Governance", href: "/company/leadership-governance", badge: "GATED", description: "Relevant leadership and governance information once approved." },
           { label: "Global Presence", href: "/company/global-presence", badge: "GATED", description: "Corporate locations and operating presence; distinguish HQ from registered offices." },
         ],
       },
@@ -307,7 +307,7 @@ export const megaMenus: MegaMenu[] = [
         heading: "News & Careers",
         links: [
           { label: "Newsroom", href: "/company/newsroom", description: "Company announcements and media resources." },
-          { label: "Press & Media", href: "/company/press", badge: "GATED", description: "Press contact and approved brand/media assets." },
+          { label: "Press & Media", href: "/company/press-media", badge: "GATED", description: "Press contact and approved brand/media assets." },
           { label: "Careers", href: "/company/careers", description: "Open roles and employment information." },
         ],
       },
@@ -326,7 +326,7 @@ export const megaMenus: MegaMenu[] = [
       imageAlt: "Young players with a basketball, shot from below",
       title: "Corporate identity",
       text: "ZOIKO SPORTS is the public masterbrand. Zoiko Tech Inc.",
-      cta: { label: "Company Overview", href: "/about" },
+      cta: { label: "Company Overview", href: "/company" },
     },
   },
 ];
@@ -406,8 +406,8 @@ export const footerColumns: NavColumn[] = [
   {
     heading: "Company",
     links: [
-      { label: "Company", href: "/about" },
-      { label: "Leadership", href: "/company/leadership" },
+      { label: "Company", href: "/company" },
+      { label: "Leadership", href: "/company/leadership-governance" },
       { label: "Careers", href: "/company/careers" },
       { label: "Newsroom", href: "/company/newsroom" },
       { label: "Contact", href: "/contact" },
