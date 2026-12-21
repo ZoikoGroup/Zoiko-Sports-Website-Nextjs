@@ -339,7 +339,7 @@ export const footerColumns: NavColumn[] = [
     links: [
       { label: "Platform Overview", href: "/platform" },
       { label: "Event Planning", href: "/platform/event-planning" },
-      { label: "Readiness", href: "/platform/readiness-checks" },
+      { label: "Readiness", href: "/platform/readiness" },
       { label: "Event-Day Coordination", href: "/platform/event-operations" },
       { label: "Decisions & Records", href: "/platform/operational-records" },
     ],
