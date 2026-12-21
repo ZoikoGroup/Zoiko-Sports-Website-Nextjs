@@ -1,9 +1,11 @@
 import type { NextConfig } from "next";
 
 /**
- * The site runs as a Next.js server: `npm run build` then `npm start` (next start).
+ * Static export: `npm run build` writes plain files to the "out" folder,
+ * which Jenkins uploads to the web server (no `next start` needed).
  */
 const nextConfig: NextConfig = {
+  output: "export",
   // The image resizer (/_next/image) is a server feature; images are served as committed.
   images: { unoptimized: true },
   turbopack: {

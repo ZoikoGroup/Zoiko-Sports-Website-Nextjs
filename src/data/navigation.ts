@@ -261,9 +261,9 @@ export const megaMenus: MegaMenu[] = [
         heading: "Learn",
         links: [
           { label: "Resource Center", href: "/resources", description: "Curated entry point for all public guidance." },
-          { label: "Product Guides", href: "/resources/guides", badge: "GATED", description: "Explain workflows and product usage at the appropriate release stage." },
-          { label: "Insights & Research", href: "/resources/insights", description: "Operational analysis and original research." },
-          { label: "Events & Webinars", href: "/resources/events", badge: "GATED", description: "Only when an active program exists." },
+          { label: "Product Guides", href: "/resources/product-guides", badge: "GATED", description: "Explain workflows and product usage at the appropriate release stage." },
+          { label: "Insights & Research", href: "/resources/insights-research", description: "Operational analysis and original research." },
+          { label: "Events & Webinars", href: "/resources/events-webinars", badge: "GATED", description: "Only when an active program exists." },
         ],
       },
       {
@@ -279,7 +279,7 @@ export const megaMenus: MegaMenu[] = [
         links: [
           { label: "Help Center", href: "/support", badge: "GATED", description: "Public/self-service support once content exists." },
           { label: "Developer Docs", href: "/integrations/developer-documentation", badge: "FUTURE", description: "Released interface documentation." },
-          { label: "Contact Support", href: "/support/contact", badge: "GATED", description: "For authenticated/contracted users when support process is live." },
+          { label: "Contact Support", href: "/resources/contact-support", badge: "GATED", description: "For authenticated/contracted users when support process is live." },
         ],
       },
     ],
@@ -298,8 +298,8 @@ export const megaMenus: MegaMenu[] = [
       {
         heading: "Company",
         links: [
-          { label: "Company Overview", href: "/about", description: "What Zoiko Sports is, who operates it, and how it fits within Zoiko." },
-          { label: "Leadership & Governance", href: "/company/leadership", badge: "GATED", description: "Relevant leadership and governance information once approved." },
+          { label: "Company Overview", href: "/company", description: "What Zoiko Sports is, who operates it, and how it fits within Zoiko." },
+          { label: "Leadership & Governance", href: "/company/leadership-governance", badge: "GATED", description: "Relevant leadership and governance information once approved." },
           { label: "Global Presence", href: "/company/global-presence", badge: "GATED", description: "Corporate locations and operating presence; distinguish HQ from registered offices." },
         ],
       },
@@ -307,7 +307,7 @@ export const megaMenus: MegaMenu[] = [
         heading: "News & Careers",
         links: [
           { label: "Newsroom", href: "/company/newsroom", description: "Company announcements and media resources." },
-          { label: "Press & Media", href: "/company/press", badge: "GATED", description: "Press contact and approved brand/media assets." },
+          { label: "Press & Media", href: "/company/press-media", badge: "GATED", description: "Press contact and approved brand/media assets." },
           { label: "Careers", href: "/company/careers", description: "Open roles and employment information." },
         ],
       },
@@ -326,7 +326,7 @@ export const megaMenus: MegaMenu[] = [
       imageAlt: "Young players with a basketball, shot from below",
       title: "Corporate identity",
       text: "ZOIKO SPORTS is the public masterbrand. Zoiko Tech Inc.",
-      cta: { label: "Company Overview", href: "/about" },
+      cta: { label: "Company Overview", href: "/company" },
     },
   },
 ];
@@ -339,7 +339,7 @@ export const footerColumns: NavColumn[] = [
     links: [
       { label: "Platform Overview", href: "/platform" },
       { label: "Event Planning", href: "/platform/event-planning" },
-      { label: "Readiness", href: "/platform/readiness-checks" },
+      { label: "Readiness", href: "/platform/readiness" },
       { label: "Event-Day Coordination", href: "/platform/event-operations" },
       { label: "Decisions & Records", href: "/platform/decisions-records" },
     ],
@@ -397,8 +397,8 @@ export const footerColumns: NavColumn[] = [
     heading: "Resources",
     links: [
       { label: "Resource Center", href: "/resources" },
-      { label: "Guides", href: "/resources/guides" },
-      { label: "Insights", href: "/resources/insights" },
+      { label: "Guides", href: "/resources/product-guides" },
+      { label: "Insights", href: "/resources/insights-research" },
       { label: "Customer Stories", href: "/resources/customer-stories" },
       { label: "FAQs", href: "/resources/faqs" },
     ],
@@ -406,8 +406,8 @@ export const footerColumns: NavColumn[] = [
   {
     heading: "Company",
     links: [
-      { label: "Company", href: "/about" },
-      { label: "Leadership", href: "/company/leadership" },
+      { label: "Company", href: "/company" },
+      { label: "Leadership", href: "/company/leadership-governance" },
       { label: "Careers", href: "/company/careers" },
       { label: "Newsroom", href: "/company/newsroom" },
       { label: "Contact", href: "/contact" },
@@ -417,7 +417,7 @@ export const footerColumns: NavColumn[] = [
     heading: "Support",
     links: [
       { label: "Help Center", href: "/support", badge: "GATED" },
-      { label: "Contact Support", href: "/support/contact", badge: "GATED" },
+      { label: "Contact Support", href: "/resources/contact-support", badge: "GATED" },
       { label: "System Status", href: "/status", badge: "GATED" },
       { label: "Service Updates", href: "/support/service-updates", badge: "GATED" },
     ],
