@@ -22,6 +22,8 @@ export const navPaths = new Set(
  * The `[...slug]` placeholder skips these so it never pre-renders over them.
  */
 export const builtPaths = new Set(["/about", "/integrations", "/integrations/data-imports", "/integrations/scheduling-calendars", "/integrations/request","/platform/approvals-decisions", "/platform/competition-operations",
+  "/platform/decisions-records",
+  "/platform/event-operations",
   "/platform/operational-records",
   "/platform/organizations-access",
   "/platform/post-event-review",
@@ -29,6 +31,7 @@ export const builtPaths = new Set(["/about", "/integrations", "/integrations/dat
   "/platform/venue-operations",
   "/solutions",
   "/solutions/competition-to-venue",
+  "/solutions/cross-organization-coordination",
   "/solutions/decision-approval-records",
   "/solutions/event-readiness",
   "/solutions/post-event-review",

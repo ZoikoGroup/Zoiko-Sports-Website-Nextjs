@@ -341,7 +341,7 @@ export const footerColumns: NavColumn[] = [
       { label: "Event Planning", href: "/platform/event-planning" },
       { label: "Readiness", href: "/platform/readiness-checks" },
       { label: "Event-Day Coordination", href: "/platform/event-operations" },
-      { label: "Decisions & Records", href: "/platform/operational-records" },
+      { label: "Decisions & Records", href: "/platform/decisions-records" },
     ],
   },
   {
@@ -350,7 +350,7 @@ export const footerColumns: NavColumn[] = [
       { label: "Solutions Overview", href: "/solutions" },
       { label: "Competition Operations", href: "/platform/competition-operations" },
       { label: "Venue Readiness", href: "/solutions/event-readiness" },
-      { label: "Cross-Organization Coordination", href: "/solutions/competition-to-venue" },
+      { label: "Cross-Organization Coordination", href: "/solutions/cross-organization-coordination" },
       { label: "Event-Day Exceptions", href: "/solutions/exception-coordination" },
     ],
   },
