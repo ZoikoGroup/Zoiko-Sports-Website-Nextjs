@@ -21,7 +21,23 @@ export const navPaths = new Set(
  * Nav paths that have their own route under src/app (e.g. app/about/page.tsx).
  * The `[...slug]` placeholder skips these so it never pre-renders over them.
  */
-export const builtPaths = new Set(["/about", "/company", "/company/careers", "/company/global-presence", "/company/leadership-governance", "/company/newsroom", "/company/press-media", "/integrations", "/integrations/data-imports", "/integrations/scheduling-calendars", "/integrations/request", "/platform", "/platform/approvals-decisions", "/platform/competition-operations",
+export const builtPaths = new Set([
+  "/about",
+  "/company",
+  "/company/careers",
+  "/company/global-presence",
+  "/company/leadership-governance",
+  "/company/newsroom",
+  "/company/press-media",
+  "/integrations",
+  "/integrations/data-imports",
+  "/integrations/request",
+  "/integrations/scheduling-calendars",
+  "/platform",
+  "/platform/approvals-decisions",
+  "/platform/competition-operations",
+  "/platform/decisions-records",
+  "/platform/event-operations",
   "/platform/event-planning",
   "/platform/operational-records",
   "/platform/organizations-access",
@@ -39,6 +55,7 @@ export const builtPaths = new Set(["/about", "/company", "/company/careers", "/c
   "/resources/release-notes",
   "/solutions",
   "/solutions/competition-to-venue",
+  "/solutions/cross-organization-coordination",
   "/solutions/decision-approval-records",
   "/solutions/event-readiness",
   "/solutions/post-event-review",
