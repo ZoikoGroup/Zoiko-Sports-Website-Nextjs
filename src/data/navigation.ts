@@ -347,6 +347,10 @@ export const footerColumns: NavColumn[] = [
   {
     heading: "Solutions",
     links: [
+      { label: "Solutions Overview", href: "/solutions/overview" },
+      { label: "Competition Operations", href: "/solutions/competition-operations" },
+      { label: "Venue Readiness", href: "/solutions/venue-readiness" },
+      { label: "Cross-Organization Coordination", href: "/solutions/competition-to-venue" },
       { label: "Solutions Overview", href: "/solutions" },
       { label: "Competition Operations", href: "/platform/competition-operations" },
       { label: "Venue Readiness", href: "/solutions/event-readiness" },
