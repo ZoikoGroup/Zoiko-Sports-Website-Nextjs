@@ -32,7 +32,7 @@ export function Footer() {
                   </p>
                   <ul className="space-y-3">
                     {col.links.map((link) => (
-                      <li key={link.label} className="flex flex-wrap items-center gap-x-2 gap-y-1">
+                      <li key={`${link.label}-${link.href}`} className="flex flex-wrap items-center gap-x-2 gap-y-1">
                         <SmartLink
                           href={link.href}
                           className="group relative inline-block text-[14px] leading-snug text-white/85 transition-all duration-300 hover:translate-x-1 hover:text-white"
